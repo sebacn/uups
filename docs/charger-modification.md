@@ -67,8 +67,8 @@ Keep the current at or below the cell maker's recommended charging current.
 The VINSEN pin also works as an enable input. Above 1.5 V the charger runs, and below 1.3 V it goes into standby.
 
 - Connect a small N-MOSFET, such as a 2N7002, from VINSEN (drain) to GND (source).
-- Drive the gate from GPIO26 through 1 kΩ, with 100 kΩ from gate to GND.
-- GPIO26 high turns the charger off.
+- Drive the gate from GPIO10 through 1 kΩ, with 100 kΩ from gate to GND.
+- GPIO10 high turns the charger off.
 
 If the ESP32 fails, the charger stays on and still stops by itself when the pack is full.
 
@@ -81,7 +81,7 @@ The chip also supports I2C, but with 5 V logic and the same `0x75` address as th
 3. Power the module from a current-limited 15 V supply, **without the battery**, and measure the BAT output. A charger can pulse without a battery, so treat this as a rough check. Stop if it goes above 14.0 V.
 4. Connect the pack through its BMS and fuse, and watch the whole first charge with a multimeter. Disconnect at once if the pack goes above 14.0 V or any cell goes above 3.6 V.
 5. Check that the current is about 1 A, and that charging stops by itself.
-6. Check that GPIO26 turns the charger off and on.
+6. Check that GPIO10 turns the charger off and on.
 
 ## Reference
 
