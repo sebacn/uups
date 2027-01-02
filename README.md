@@ -1,6 +1,6 @@
 # uups
 
-A small DC UPS that keeps two NAS units running during a mains outage: an Odroid HC4 at 15 V and an Odroid HC2 at 12 V. It uses a 4S LiFePO4 battery and inexpensive ready-made modules, and is monitored and controlled by an ESP32 from Home Assistant.
+A small DC UPS that keeps two NAS units running during a mains outage: an Odroid HC4 at 15 V and an Odroid HC2 at 12 V. It uses a 4S LiFePO4 battery and inexpensive ready-made modules, and is monitored and controlled by an ESP32-S3 (LOLIN S3 Mini) from Home Assistant.
 
 > [!WARNING]
 > **Status: design only. This has not been built or tested yet.**
@@ -26,7 +26,7 @@ flowchart TD
     SW --> NAS["Odroid HC4<br/>15 V"]
     OR --> B12["12 V converter<br/>and INA226"]
     B12 --> HC2["Odroid HC2<br/>12 V"]
-    BUCK --> ESP["ESP32<br/>ESPHome"]
+    BUCK --> ESP["LOLIN S3 Mini<br/>ESPHome"]
 ```
 
 ## Target specifications

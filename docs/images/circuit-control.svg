@@ -3,15 +3,15 @@
 <rect width="1900" height="1210" fill="#fff"/>
 <text x="30" y="28" font-size="22" text-anchor="start" fill="#111" font-weight="bold">uups sheet 2: ESP32 and control circuits (untested design)</text>
 <rect x="760" y="110" width="300" height="1040" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="910.0" y="100" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U9 ESP32-WROOM dev board</text>
-<text x="768" y="175" font-size="14" text-anchor="start" fill="#111">GPIO21 SDA</text>
+<text x="910.0" y="100" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U9 LOLIN S3 Mini (ESP32-S3)</text>
+<text x="768" y="175" font-size="14" text-anchor="start" fill="#111">GPIO35 SDA</text>
 <polyline points="760,170 330,170" fill="none" stroke="#111" stroke-width="2"/>
 <circle cx="620" cy="170" r="5" fill="#111"/>
 <polyline points="620,100 620,113" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="620,157 620,170" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="612" y="113" width="16" height="44" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="606" y="133" font-size="14" text-anchor="end" fill="#111">R1 4k7</text>
-<text x="768" y="215" font-size="14" text-anchor="start" fill="#111">GPIO22 SCL</text>
+<text x="768" y="215" font-size="14" text-anchor="start" fill="#111">GPIO36 SCL</text>
 <polyline points="760,210 330,210" fill="none" stroke="#111" stroke-width="2"/>
 <circle cx="690" cy="210" r="5" fill="#111"/>
 <polyline points="690,100 690,113" fill="none" stroke="#111" stroke-width="2"/>
@@ -30,14 +30,14 @@
 <text x="75" y="170" font-size="13" text-anchor="start" fill="#111">U6 0x40: A1=GND A0=GND</text>
 <text x="75" y="192" font-size="13" text-anchor="start" fill="#111">U7 0x41: A1=GND A0=VS</text>
 <text x="75" y="214" font-size="13" text-anchor="start" fill="#111">U8 0x44: A1=VS  A0=GND</text>
-<text x="768" y="425" font-size="14" text-anchor="start" fill="#111">GPIO18 SDA</text>
+<text x="768" y="425" font-size="14" text-anchor="start" fill="#111">GPIO11 SDA</text>
 <polyline points="760,420 330,420" fill="none" stroke="#111" stroke-width="2"/>
 <circle cx="560" cy="420" r="5" fill="#111"/>
 <polyline points="560,340 560,358" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="560,402 560,420" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="552" y="358" width="16" height="44" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="546" y="378" font-size="14" text-anchor="end" fill="#111">R3 4k7</text>
-<text x="768" y="465" font-size="14" text-anchor="start" fill="#111">GPIO19 SCL</text>
+<text x="768" y="465" font-size="14" text-anchor="start" fill="#111">GPIO12 SCL</text>
 <polyline points="760,460 330,460" fill="none" stroke="#111" stroke-width="2"/>
 <circle cx="630" cy="460" r="5" fill="#111"/>
 <polyline points="630,340 630,358" fill="none" stroke="#111" stroke-width="2"/>
@@ -58,7 +58,7 @@
 <text x="322" y="425" font-size="14" text-anchor="end" fill="#111">SDA (R16 pad)</text>
 <text x="322" y="465" font-size="14" text-anchor="end" fill="#111">SCL (R15 pad)</text>
 <text x="322" y="505" font-size="14" text-anchor="end" fill="#111">INT (D4 pad)</text>
-<text x="768" y="725" font-size="14" text-anchor="start" fill="#111">GPIO34 mains sense</text>
+<text x="768" y="725" font-size="14" text-anchor="start" fill="#111">GPIO2 mains sense</text>
 <polyline points="760,720 400,720" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="355" y="607" width="81" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="395.5" y="625" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">ADP_15V</text>
@@ -85,21 +85,21 @@
 <polyline points="506,822 534,822" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="511,828 529,828" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="516,834 524,834" fill="none" stroke="#111" stroke-width="2"/>
-<text x="768" y="925" font-size="14" text-anchor="start" fill="#111">5V</text>
+<text x="768" y="925" font-size="14" text-anchor="start" fill="#111">VBUS (V)</text>
 <polyline points="760,920 700,920" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="628" y="907" width="72" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="664.0" y="925" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">5V_ESP</text>
-<text x="768" y="985" font-size="14" text-anchor="start" fill="#111">3V3</text>
+<text x="768" y="985" font-size="14" text-anchor="start" fill="#111">3.3V (3V)</text>
 <polyline points="760,980 700,980" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="655" y="967" width="45" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="677.5" y="985" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">3V3</text>
-<text x="768" y="1045" font-size="14" text-anchor="start" fill="#111">GND</text>
+<text x="768" y="1045" font-size="14" text-anchor="start" fill="#111">GND (G)</text>
 <polyline points="760,1040 700,1040" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="700,1040 700,1052" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="686,1052 714,1052" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="691,1058 709,1058" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="696,1064 704,1064" fill="none" stroke="#111" stroke-width="2"/>
-<text x="1052" y="445" font-size="14" text-anchor="end" fill="#111">GPIO25 HC4 off</text>
+<text x="1052" y="445" font-size="14" text-anchor="end" fill="#111">GPIO4 HC4 off</text>
 <polyline points="1060,440 1100,440" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1100" y="432" width="60" height="16" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="1130.0" y="424" font-size="14" text-anchor="middle" fill="#111">R8 1k</text>
@@ -204,7 +204,7 @@
 <rect x="1700" y="352" width="117" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="1758.5" y="370" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">to RS2, HC4</text>
 <text x="1690" y="395" font-size="14" text-anchor="start" fill="#111">HC4 on by default</text>
-<text x="1052" y="645" font-size="14" text-anchor="end" fill="#111">GPIO26 charger off</text>
+<text x="1052" y="645" font-size="14" text-anchor="end" fill="#111">GPIO10 charger off</text>
 <polyline points="1060,640 1100,640" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1100" y="632" width="60" height="16" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="1130.0" y="624" font-size="14" text-anchor="middle" fill="#111">R14 1k</text>
@@ -238,7 +238,7 @@
 <rect x="1400" y="567" width="72" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="1436.0" y="585" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">VINSEN</text>
 <text x="1490" y="585" font-size="14" text-anchor="start" fill="#111">charger on by default</text>
-<text x="1052" y="825" font-size="14" text-anchor="end" fill="#111">GPIO27 HC2 off</text>
+<text x="1052" y="825" font-size="14" text-anchor="end" fill="#111">GPIO13 HC2 off</text>
 <polyline points="1060,820 1100,820" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1100" y="812" width="60" height="16" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="1130.0" y="804" font-size="14" text-anchor="middle" fill="#111">R16 1k</text>
@@ -272,13 +272,13 @@
 <rect x="1400" y="747" width="72" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="1436.0" y="765" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">HC2_EN</text>
 <text x="1490" y="765" font-size="14" text-anchor="start" fill="#111">HC2 on by default</text>
-<text x="1052" y="995" font-size="14" text-anchor="end" fill="#111">GPIO33 TX1</text>
+<text x="1052" y="995" font-size="14" text-anchor="end" fill="#111">GPIO16 TX1</text>
 <polyline points="1060,990 1100,990" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1100" y="982" width="50" height="16" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="1125.0" y="974" font-size="14" text-anchor="middle" fill="#111"></text>
 <text x="1160" y="983" font-size="13" text-anchor="start" fill="#111">R18 1k</text>
 <polyline points="1150,990 1400,990" fill="none" stroke="#111" stroke-width="2"/>
-<text x="1052" y="1035" font-size="14" text-anchor="end" fill="#111">GPIO32 RX1</text>
+<text x="1052" y="1035" font-size="14" text-anchor="end" fill="#111">GPIO18 RX1</text>
 <polyline points="1060,1030 1100,1030" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1100" y="1022" width="50" height="16" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="1125.0" y="1014" font-size="14" text-anchor="middle" fill="#111"></text>
@@ -296,7 +296,7 @@
 <text x="1125.0" y="1074" font-size="14" text-anchor="middle" fill="#111"></text>
 <text x="1160" y="1083" font-size="13" text-anchor="start" fill="#111">R20 1k</text>
 <polyline points="1150,1090 1400,1090" fill="none" stroke="#111" stroke-width="2"/>
-<text x="1052" y="1135" font-size="14" text-anchor="end" fill="#111">GPIO16 RX2</text>
+<text x="1052" y="1135" font-size="14" text-anchor="end" fill="#111">GPIO21 RX2</text>
 <polyline points="1060,1130 1100,1130" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1100" y="1122" width="50" height="16" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="1125.0" y="1114" font-size="14" text-anchor="middle" fill="#111"></text>

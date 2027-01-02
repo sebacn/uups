@@ -31,20 +31,22 @@ The HC4 runs directly from the adapter. The HC2 runs from the same 15 V rail thr
 
 ## Signal wiring
 
-Pins are for an ESP32-WROOM board. See [circuit.md](circuit.md) for the circuits around them.
+Pins are for a **LOLIN S3 Mini** (ESP32-S3). See [circuit.md](circuit.md) for the circuits around them.
 
 | Signal | Pin | Notes |
 |---|---|---|
-| I2C bus 1 SDA / SCL | GPIO21 / GPIO22 | INA226 sensors: HC4 0x40, battery 0x41, HC2 0x44 |
-| I2C bus 2 SDA / SCL | GPIO18 / GPIO19 | IP2368 module, 0x75, if its chip supports I2C |
-| HC4 off | GPIO25 | High = off. On by default |
-| Charger off | GPIO26 | High = off. On by default |
-| HC2 off | GPIO27 | High = off. On by default |
-| Mains sense | GPIO34 | 15 V reads as 2.5 V |
-| HC4 serial TX / RX | GPIO33 / GPIO32 | USB-serial adapter in an HC4 USB port |
-| HC2 serial TX / RX | GPIO17 / GPIO16 | USB-serial adapter in the HC2 USB port |
+| I2C bus 1 SDA / SCL | GPIO35 / GPIO36 | INA226 sensors: HC4 0x40, battery 0x41, HC2 0x44 |
+| I2C bus 2 SDA / SCL | GPIO11 / GPIO12 | IP2368 module, 0x75, if its chip supports I2C |
+| HC4 off | GPIO4 | High = off. On by default |
+| Charger off | GPIO10 | High = off. On by default |
+| HC2 off | GPIO13 | High = off. On by default |
+| Mains sense | GPIO2 | 15 V reads as 2.5 V. On ADC1 |
+| HC4 serial TX / RX | GPIO16 / GPIO18 | USB-serial adapter in an HC4 USB port |
+| HC2 serial TX / RX | GPIO17 / GPIO21 | USB-serial adapter in the HC2 USB port |
 
 - Mains sense connects **before** the ideal diode. After it, the ESP32 would also see the battery supply.
+- The three "off" signals use pins that only glitch **low** at power-up, and low means on. A restart therefore cannot briefly cut power to a running NAS.
+- Left free on purpose: GPIO43 (prints boot messages), GPIO3 (selects a boot option) and GPIO47 (on-board RGB LED).
 - Each NAS has its own serial link, so a shutdown does not depend on the network or on the other NAS.
 
 ### IP2368 I2C support
@@ -162,4 +164,6 @@ Runtime ≈ pack energy in Wh × 0.9 ÷ (power at the 15 V rail + losses on batt
 - [HC2 disk parking report](https://forum.armbian.com/topic/55809-request-to-update-distro-park-heads-of-hard-disks-before-shutdown/)
 - [IP2368 library, datasheets and register documents](https://github.com/D-314/IP2368-Arduino-Library)
 - [IP2721 datasheet](https://atta.szlcsc.com/upload/public/pdf/source/20200610/C603176_729C2C55A9E6451BDA9FCB913350E23E.pdf)
+- [LOLIN S3 Mini pinout and schematic](https://www.wemos.cc/en/latest/s3/s3_mini.html)
+- [ESP32-S3 power-up glitches and boot pins](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html)
 - [misch2/ups12v](https://github.com/misch2/ups12v), a BQ25798/BQ25792 UPS with an ESP32

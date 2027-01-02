@@ -37,9 +37,12 @@ Everything depends on this test, so do it first.
 
 - [ ] Both outputs stay on while the ESP32 restarts, and while it is unplugged.
 - [ ] The 12 V converter is on with EN unconnected, and off with EN pulled low.
-- [ ] GPIO25 switches only the HC4 output, and GPIO27 only the HC2 output.
+- [ ] GPIO4 switches only the HC4 output, and GPIO13 only the HC2 output.
 - [ ] After a power-on, the HC2 starts about 30 seconds after the HC4, and charging starts last.
 - [ ] The three INA226 sensors match a multimeter.
+- [ ] With the UPS running and no USB cable, `5V_ESP` is between 4.4 V and 5.2 V.
+- [ ] Restarting the ESP32 20 times never interrupts either output. Check with an oscilloscope.
+- [ ] Restarting it never triggers a NAS shutdown.
 - [ ] The ESP32 keeps running through a switchover.
 - [ ] Mains sense reports an outage and a return correctly.
 - [ ] A low battery triggers the shutdown request with Wi-Fi switched off.
