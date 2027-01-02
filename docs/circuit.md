@@ -77,7 +77,15 @@ Not on the board:
 
 ### Where the values come from
 
-The chip's circuit, layout and footprint follow TI's TPS55289 datasheet. The coil and the large capacitors (6.8 µH, 2 × 150 µF, 2 × 220 µF) match those visible in photos of the [BurningElectronics converter V4.0](https://www.pcbway.com/project/shareproject/NEW_I2C_controllable_buck_boost_converter_V4_0_539f0177.html). His parts list needs a login and was not used, and no files were copied from his project.
+The chip's circuit, layout and footprint follow TI's TPS55289 datasheet. The 150 µF, 220 µF and 100 nF capacitors use the part numbers from the parts list of the [BurningElectronics converter V4.0](https://www.pcbway.com/project/shareproject/NEW_I2C_controllable_buck_boost_converter_V4_0_539f0177.html). None of his schematic or board files were used.
+
+Do not copy these parts from his list without changing the design:
+
+| His part | Why not |
+|---|---|
+| XR1365-6R8M coil | Same 6.8 µH, but it is larger and does not fit the pads for L1 |
+| 5 mΩ current resistor | It would double the power-up current limit from 5 A to 10 A |
+| Resistors and small capacitors around the chip | Ours are calculated for 14.8 V |
 
 ### Current sensing
 

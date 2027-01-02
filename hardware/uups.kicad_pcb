@@ -2556,7 +2556,7 @@
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 7881be41-55a1-4b80-bf96-89eb55ef5795)
     )
-    (fp_text value "150u 35V+" (at 2.5 6.25) (layer "F.Fab") hide
+    (fp_text value "150u 63V" (at 2.5 6.25) (layer "F.Fab") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp bbd8c411-e2fa-429d-889b-9d555e45fadd)
     )
@@ -6438,7 +6438,7 @@
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 48e7634c-7779-43ad-9134-1ee27c98db51)
     )
-    (fp_text value "150u 35V+" (at 2.5 6.25) (layer "F.Fab") hide
+    (fp_text value "150u 63V" (at 2.5 6.25) (layer "F.Fab") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp a68a2755-15dc-4202-b5ff-7f9d68f79829)
     )
