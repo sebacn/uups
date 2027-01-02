@@ -22,7 +22,7 @@ flowchart TD
     MODB --> TRG["IP2721 PD trigger<br/>set to 15 V"]
     TRG --> OR
     OR --> SW["Load switch<br/>and INA226"]
-    OR --> BUCK["5 V buck"]
+    OR --> BUCK["5 V converter"]
     SW --> NAS["Odroid HC4<br/>15 V"]
     OR --> B12["12 V converter<br/>and INA226"]
     B12 --> HC2["Odroid HC2<br/>12 V"]

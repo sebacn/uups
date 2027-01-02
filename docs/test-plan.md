@@ -36,6 +36,8 @@ Everything depends on this test, so do it first.
 ## 4. Control
 
 - [ ] Both outputs stay on while the ESP32 restarts, and while it is unplugged.
+- [ ] U4 and U5 are labelled. U4 gives 12 V and U5 gives 5 V, measured before anything is connected to them.
+- [ ] U5 draws under 5 mA at 15 V with no load.
 - [ ] The 12 V converter is on with EN unconnected, and off with EN pulled low.
 - [ ] GPIO4 switches only the HC4 output, and GPIO13 only the HC2 output.
 - [ ] After a power-on, the HC2 starts about 30 seconds after the HC4, and charging starts last.

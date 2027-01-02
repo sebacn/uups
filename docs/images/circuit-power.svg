@@ -182,8 +182,8 @@
 <text x="1265" y="812" font-size="14" text-anchor="middle" fill="#111">F6 1 A</text>
 <polyline points="1295,830 1350,830" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1350" y="795" width="160" height="100" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="1430.0" y="765" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U5 5 V buck</text>
-<text x="1430.0" y="785" font-size="14" text-anchor="middle" fill="#111">low idle current</text>
+<text x="1430.0" y="765" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U5 Mini560 PRO</text>
+<text x="1430.0" y="785" font-size="14" text-anchor="middle" fill="#111">5 V version</text>
 <text x="1358" y="835" font-size="14" text-anchor="start" fill="#111">VIN</text>
 <text x="1358" y="875" font-size="14" text-anchor="start" fill="#111">GND</text>
 <text x="1502" y="835" font-size="14" text-anchor="end" fill="#111">VOUT</text>

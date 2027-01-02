@@ -41,7 +41,7 @@
 | U2 | IP2368 module | 4S LiFePO4, 45 W output |
 | U3 | IP2721 PD trigger | 15 V |
 | U4 | Mini560 PRO, 12 V version | 14–32 V input, 3 A, on unless EN is pulled low. These are seller figures: confirm them on the real module |
-| U5 | 5 V buck module | 0.5 A or more, low idle current |
+| U5 | Mini560 PRO, 5 V version | Powers U9. EN stays unconnected, so it is always on. **Looks like U4: label both, and measure the output before connecting U9** |
 | U6, U7, U8 | INA226 modules | Addresses 0x40, 0x41, 0x44 |
 | U9 | LOLIN S3 Mini (ESP32-S3FH4R2) | The "S3 Super Mini" is a different board with a different pinout |
 | U10, U11 | USB-serial adapters with 3.3 V logic | |

@@ -25,7 +25,7 @@ The HC4 runs directly from the adapter. The HC2 runs from the same 15 V rail thr
 | Two ideal diodes | Select the higher of the two 15 V supplies |
 | Load switch | Lets the ESP32 disconnect and restart the HC4 |
 | 12 V converter | Mini560 PRO. Powers the HC2, and its EN pin switches the HC2 off |
-| 5 V buck | Powers the ESP32 from the combined 15 V rail |
+| 5 V converter | Mini560 PRO, 5 V version. Powers the ESP32 from the combined 15 V rail |
 
 **Diode order matters.** Under load, the adapter must stay slightly above the battery supply. If it does not, the battery powers the NAS even on mains. Measure both. If the order is wrong, the battery path needs its own switch that stays off while mains is present.
 
@@ -146,6 +146,7 @@ Runtime ≈ pack energy in Wh × 0.9 ÷ (power at the 15 V rail + losses on batt
 
 - **Disk spin-up on battery.** Both disks spinning up together exceed 45 W. A second 3.5" drive in the HC4 would exceed it on its own.
 - **Short HC2 pulse at start.** The HC2 is on until the ESP32 has booted, usually under a second.
+- **5 V converter idle loss.** No measured figure was found for the Mini560 PRO with almost no load. It runs all the time, so it is measured in the [test plan](test-plan.md).
 - **Light-load behaviour.** The whole design depends on the IP2368 module holding 15 V with almost no load. This must be tested first.
 
 ## Alternatives considered
