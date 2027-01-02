@@ -32,7 +32,7 @@ Nothing here excludes liability that cannot be excluded by law.
 
 - **Lithium batteries** can catch fire or explode if they are overcharged, short-circuited, reversed, overheated, damaged or charged below 0 °C. Always use a suitable BMS and a fuse at the pack, and never leave early tests unattended.
 - **Wrong charger setting.** The IP2365 charger module is made for Li-ion cells. Its 4S setting charges to 16.8 V, which is dangerous for a 4S LiFePO4 pack.
-- **Wrong output voltage.** The USB-C trigger can be set to 20 V. That can destroy a 15 V device.
+- **Wrong output voltage.** The USB-C trigger can be set to 20 V. That can destroy a 15 V device. The UPS also has separate 12 V and 15 V outputs, and swapping their plugs can damage a device.
 - **Modified modules** no longer match the manufacturer's design, and any warranty on them may be void.
 - **Mains voltage.** Use only a certified external adapter, and do not open it.
 
