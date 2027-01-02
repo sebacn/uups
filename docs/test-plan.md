@@ -4,20 +4,21 @@
 
 Record the results in this file as tests are done.
 
-## 1. IP2368 module as the 15 V supply
+## 1. TPS55289 converter
 
-Everything depends on this test, so do it first.
+Test it alone, before the other parts are fitted. Use a laboratory supply set to 12.8 V and limited to 0.5 A instead of the battery, and any 3.3 V I2C controller.
 
-- [ ] The module is set to 4 cells and LiFePO4.
-- [ ] The PD trigger is set to **15 V, not 20 V**, and measured with a multimeter before anything else is connected.
-- [ ] The module supplies power from the battery. Some versions only charge, and some need one charge first.
-- [ ] It holds 15 V for 12 hours with **no load**.
-- [ ] It holds 15 V for 4 hours at 0.4 A, about the load of one idle NAS, and at 0.8 A, about the load of both.
-- [ ] Output stays between 14.5 V and 15.5 V at 1 A and 2 A.
-- [ ] It supplies 2.7 A at 15 V for 10 minutes without overheating. If it stops earlier, it is probably set to 20–30 W: see [IP2368 output power](design.md#ip2368-output-power).
-- [ ] The maximum current before it shuts down is known.
-- [ ] It starts up into the discharged bus capacitor C1 with no mains.
-- [ ] Battery current with no load is known. The estimate is under 15 mA.
+- [ ] No short from VBAT, `TPS_VOUT` or SW1/SW2 to ground before the first power-up.
+- [ ] It draws under 5 mA with the output off, and VCC (at C19) is about 5.2 V.
+- [ ] It answers at address 0x75, and the output stays near 0 V until enabled.
+- [ ] Set to 5 V first, then 14.8 V, the output follows within 2 %.
+- [ ] Raise the supply limit. Output stays between 14.5 V and 15.2 V at 0.1 A, 1 A, 2 A and 3 A, from 10.5 V and from 14.4 V input.
+- [ ] It supplies 3 A for 30 minutes. No part goes above 90 °C.
+- [ ] A load step from 0.5 A to 2.5 A does not pull the output below 14.3 V, and it settles without ringing. Check with an oscilloscope.
+- [ ] The current limit works at 3.5 A, and it recovers from a short circuit.
+- [ ] It switches off at about 9.9 V input, and its output stays off when the voltage returns.
+- [ ] It holds 14.8 V for 12 hours with **no load**.
+- [ ] `TPS_INT` goes low during a fault.
 
 ## 2. Charger
 
@@ -45,6 +46,7 @@ Everything depends on this test, so do it first.
 - [ ] With the UPS running and no USB cable, `5V_ESP` is between 4.4 V and 5.2 V.
 - [ ] Restarting the ESP32 20 times never interrupts either output. Check with an oscilloscope.
 - [ ] Restarting it never triggers a NAS shutdown.
+- [ ] The ESP32 reads the converter voltage back before enabling it, and does not change it after a restart.
 - [ ] The ESP32 keeps running through a switchover.
 - [ ] Mains sense reports an outage and a return correctly.
 - [ ] A low battery triggers the shutdown request with Wi-Fi switched off.

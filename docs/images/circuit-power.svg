@@ -21,7 +21,8 @@
 <rect x="420" y="79" width="81" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="460.5" y="97" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">ADP_15V</text>
 <rect x="1010" y="95" width="130" height="50" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="1075.0" y="85" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">D1 ideal diode</text>
+<text x="1075.0" y="65" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">Ideal diode 1</text>
+<text x="1075.0" y="85" font-size="14" text-anchor="middle" fill="#111">Q6 + U12</text>
 <text x="1018" y="125" font-size="14" text-anchor="start" fill="#111">IN</text>
 <text x="1132" y="125" font-size="14" text-anchor="end" fill="#111">OUT</text>
 <polyline points="1140,120 1200,120" fill="none" stroke="#111" stroke-width="2"/>
@@ -51,7 +52,7 @@
 <text x="587.0" y="505" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">VBAT</text>
 <rect x="40" y="595" width="150" height="110" fill="#eef4fb" stroke="#111" stroke-width="2"/>
 <text x="115.0" y="565" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">BT1 4S LiFePO4</text>
-<text x="115.0" y="585" font-size="14" text-anchor="middle" fill="#111">with 4S balancing BMS</text>
+<text x="115.0" y="585" font-size="14" text-anchor="middle" fill="#111">with BMS, to J2</text>
 <text x="182" y="635" font-size="14" text-anchor="end" fill="#111">P+</text>
 <text x="182" y="685" font-size="14" text-anchor="end" fill="#111">P−</text>
 <polyline points="190,680 215,680" fill="none" stroke="#111" stroke-width="2"/>
@@ -68,33 +69,28 @@
 <text x="380.0" y="614" font-size="14" text-anchor="middle" fill="#111">RS1 10 mΩ</text>
 <text x="380.0" y="658" font-size="14" text-anchor="middle" fill="#111">U7 INA226 (0x41)</text>
 <polyline points="410,630 560,630" fill="none" stroke="#111" stroke-width="2"/>
-<rect x="560" y="595" width="170" height="110" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="645.0" y="565" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U2 IP2368 module</text>
-<text x="645.0" y="585" font-size="14" text-anchor="middle" fill="#111">4S LiFePO4, 45 W</text>
-<text x="568" y="635" font-size="14" text-anchor="start" fill="#111">BT+</text>
-<text x="568" y="685" font-size="14" text-anchor="start" fill="#111">BT−</text>
-<text x="722" y="635" font-size="14" text-anchor="end" fill="#111">USB-C</text>
+<rect x="560" y="595" width="200" height="110" fill="#eef4fb" stroke="#111" stroke-width="2"/>
+<text x="660.0" y="565" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U2 TPS55289 converter</text>
+<text x="660.0" y="585" font-size="14" text-anchor="middle" fill="#111">sheet 3, set to about 14.8 V</text>
+<text x="568" y="635" font-size="14" text-anchor="start" fill="#111">VIN</text>
+<text x="568" y="685" font-size="14" text-anchor="start" fill="#111">GND</text>
+<text x="752" y="635" font-size="14" text-anchor="end" fill="#111">VOUT</text>
 <polyline points="560,680 535,680" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="535,680 535,692" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="521,692 549,692" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="526,698 544,698" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="531,704 539,704" fill="none" stroke="#111" stroke-width="2"/>
-<polyline points="730,630 810,630" fill="none" stroke="#111" stroke-width="5"/>
-<text x="770" y="655" font-size="14" text-anchor="middle" fill="#111">cable</text>
-<rect x="810" y="595" width="140" height="110" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="880.0" y="565" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U3 IP2721 trigger</text>
-<text x="880.0" y="585" font-size="14" text-anchor="middle" fill="#111">set to 15 V, never 20 V</text>
-<text x="818" y="635" font-size="14" text-anchor="start" fill="#111">USB-C</text>
-<text x="942" y="635" font-size="14" text-anchor="end" fill="#111">OUT+</text>
-<text x="942" y="685" font-size="14" text-anchor="end" fill="#111">OUT−</text>
-<polyline points="950,680 975,680" fill="none" stroke="#111" stroke-width="2"/>
-<polyline points="975,680 975,692" fill="none" stroke="#111" stroke-width="2"/>
-<polyline points="961,692 989,692" fill="none" stroke="#111" stroke-width="2"/>
-<polyline points="966,698 984,698" fill="none" stroke="#111" stroke-width="2"/>
-<polyline points="971,704 979,704" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="760,630 830,630" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="830" y="622" width="60" height="16" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="860.0" y="614" font-size="14" text-anchor="middle" fill="#111">RS4 10 mΩ</text>
+<text x="860.0" y="658" font-size="14" text-anchor="middle" fill="#111">current limit</text>
+<polyline points="890,630 950,630" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="905" y="582" width="81" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
+<text x="945.5" y="600" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">TPS_OUT</text>
 <polyline points="950,630 1010,630" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1010" y="605" width="130" height="50" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="1075.0" y="595" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">D2 ideal diode</text>
+<text x="1075.0" y="575" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">Ideal diode 2</text>
+<text x="1075.0" y="595" font-size="14" text-anchor="middle" fill="#111">Q7 + U13</text>
 <text x="1018" y="635" font-size="14" text-anchor="start" fill="#111">IN</text>
 <text x="1132" y="635" font-size="14" text-anchor="end" fill="#111">OUT</text>
 <polyline points="1140,630 1200,630" fill="none" stroke="#111" stroke-width="2"/>
@@ -108,8 +104,8 @@
 <polyline points="1290,187.5 1290,215" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="1274,177.5 1306,177.5" fill="none" stroke="#111" stroke-width="3"/>
 <polyline points="1274,187.5 1306,187.5" fill="none" stroke="#111" stroke-width="3"/>
-<text x="1312" y="180.5" font-size="14" text-anchor="start" fill="#111">C1 470 µF</text>
-<text x="1312" y="197.5" font-size="14" text-anchor="start" fill="#111">25 V</text>
+<text x="1312" y="180.5" font-size="14" text-anchor="start" fill="#111">C1, C3</text>
+<text x="1312" y="197.5" font-size="14" text-anchor="start" fill="#111">2 × 220 µF</text>
 <polyline points="1290,215 1290,227" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="1276,227 1304,227" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="1281,233 1299,233" fill="none" stroke="#111" stroke-width="2"/>
@@ -131,7 +127,7 @@
 <text x="1590.0" y="358" font-size="14" text-anchor="middle" fill="#111">U6 INA226 (0x40)</text>
 <polyline points="1620,330 1700,330" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1700" y="295" width="150" height="100" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="1775.0" y="265" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">J2 Odroid HC4</text>
+<text x="1775.0" y="265" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">J3 to Odroid HC4</text>
 <text x="1775.0" y="285" font-size="14" text-anchor="middle" fill="#111">15 V, centre +</text>
 <text x="1708" y="335" font-size="14" text-anchor="start" fill="#111">+</text>
 <text x="1708" y="380" font-size="14" text-anchor="start" fill="#111">−</text>
@@ -167,7 +163,7 @@
 <text x="1590.0" y="588" font-size="14" text-anchor="middle" fill="#111">U8 INA226 (0x44)</text>
 <polyline points="1620,560 1700,560" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1700" y="525" width="150" height="100" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="1775.0" y="495" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">J3 Odroid HC2</text>
+<text x="1775.0" y="495" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">J4 to Odroid HC2</text>
 <text x="1775.0" y="515" font-size="14" text-anchor="middle" fill="#111">12 V, centre +</text>
 <text x="1708" y="565" font-size="14" text-anchor="start" fill="#111">+</text>
 <text x="1708" y="610" font-size="14" text-anchor="start" fill="#111">−</text>
@@ -179,7 +175,7 @@
 <polyline points="1200,830 1235,830" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1235" y="821" width="60" height="18" fill="#fff" stroke="#111" stroke-width="2"/>
 <polyline points="1235,830 1295,830" fill="none" stroke="#111" stroke-width="2"/>
-<text x="1265" y="812" font-size="14" text-anchor="middle" fill="#111">F6 1 A</text>
+<text x="1265" y="812" font-size="14" text-anchor="middle" fill="#111">F6 2 A</text>
 <polyline points="1295,830 1350,830" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1350" y="795" width="160" height="100" fill="#eef4fb" stroke="#111" stroke-width="2"/>
 <text x="1430.0" y="765" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U5 Mini560 PRO</text>
@@ -195,10 +191,10 @@
 <polyline points="1510,830 1640,830" fill="none" stroke="#111" stroke-width="2"/>
 <polygon points="1562,819 1562,841 1582,830" fill="#111"/>
 <polyline points="1582,818 1582,842" fill="none" stroke="#111" stroke-width="3"/>
-<text x="1572" y="810" font-size="14" text-anchor="middle" fill="#111">D3 1N5819</text>
+<text x="1572" y="810" font-size="14" text-anchor="middle" fill="#111">D3 SS14</text>
 <rect x="1640" y="817" width="72" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="1676.0" y="835" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">5V_ESP</text>
-<text x="40" y="830" font-size="15" text-anchor="start" fill="#111">All grounds are common. RS1–RS3 are 10 mΩ shunts for the INA226 sensors.</text>
-<text x="40" y="855" font-size="15" text-anchor="start" fill="#111">The usual 0.1 Ω shunt on INA226 modules only measures up to about 0.8 A and must be replaced.</text>
+<text x="40" y="830" font-size="15" text-anchor="start" fill="#111">All grounds are common. RS1–RS3 are 10 mΩ shunts for the INA226 chips on the board.</text>
+<text x="40" y="855" font-size="15" text-anchor="start" fill="#111">F3 is mounted at the battery pack. All other fuses are on the board.</text>
 <text x="40" y="880" font-size="15" text-anchor="start" fill="#111">RS1 polarity: IN+ on the fuse side, so discharge current reads positive.</text>
 </svg>

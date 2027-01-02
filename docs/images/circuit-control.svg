@@ -23,7 +23,7 @@
 <text x="607.5" y="91" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">3V3</text>
 <polyline points="620,100 620,98" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="60" y="135" width="270" height="110" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="195.0" y="105" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U6, U7, U8 INA226 modules</text>
+<text x="195.0" y="105" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U6, U7, U8 INA226 chips</text>
 <text x="195.0" y="125" font-size="14" text-anchor="middle" fill="#111">bus 1, VS from 3V3</text>
 <text x="322" y="175" font-size="14" text-anchor="end" fill="#111">SDA</text>
 <text x="322" y="215" font-size="14" text-anchor="end" fill="#111">SCL</text>
@@ -44,20 +44,22 @@
 <polyline points="630,402 630,460" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="622" y="358" width="16" height="44" fill="#fff" stroke="#111" stroke-width="2"/>
 <text x="644" y="378" font-size="14" text-anchor="start" fill="#111">R4 4k7</text>
-<polyline points="420,500 330,500" fill="none" stroke="#111" stroke-width="2"/>
+<text x="768" y="505" font-size="14" text-anchor="start" fill="#111">GPIO5 fault</text>
+<polyline points="760,500 330,500" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="420" cy="500" r="5" fill="#111"/>
 <polyline points="420,340 420,358" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="420,402 420,500" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="412" y="358" width="16" height="44" fill="#fff" stroke="#111" stroke-width="2"/>
-<text x="406" y="378" font-size="14" text-anchor="end" fill="#111">R5 10k</text>
+<text x="406" y="378" font-size="14" text-anchor="end" fill="#111">R27 100k</text>
 <polyline points="420,340 630,340" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="480" y="313" width="45" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
 <text x="502.5" y="331" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">3V3</text>
 <rect x="60" y="385" width="270" height="150" fill="#eef4fb" stroke="#111" stroke-width="2"/>
-<text x="195.0" y="355" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U2 IP2368 module</text>
-<text x="195.0" y="375" font-size="14" text-anchor="middle" fill="#111">bus 2, address 0x75, optional</text>
-<text x="322" y="425" font-size="14" text-anchor="end" fill="#111">SDA (R16 pad)</text>
-<text x="322" y="465" font-size="14" text-anchor="end" fill="#111">SCL (R15 pad)</text>
-<text x="322" y="505" font-size="14" text-anchor="end" fill="#111">INT (D4 pad)</text>
+<text x="195.0" y="355" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">U2 TPS55289 converter</text>
+<text x="195.0" y="375" font-size="14" text-anchor="middle" fill="#111">bus 2, address 0x75</text>
+<text x="322" y="425" font-size="14" text-anchor="end" fill="#111">SDA</text>
+<text x="322" y="465" font-size="14" text-anchor="end" fill="#111">SCL</text>
+<text x="322" y="505" font-size="14" text-anchor="end" fill="#111">FB/INT</text>
 <text x="768" y="725" font-size="14" text-anchor="start" fill="#111">GPIO2 mains sense</text>
 <polyline points="760,720 400,720" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="355" y="607" width="81" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
@@ -131,8 +133,8 @@
 <polyline points="1306,524 1314,524" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="1310,405 1310,350 1480,350" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="1380,120 1820,120" fill="none" stroke="#111" stroke-width="3"/>
-<rect x="1735" y="79" width="81" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
-<text x="1775.5" y="97" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">BUS_15V</text>
+<rect x="1735" y="79" width="63" height="26" rx="4" fill="#fff6d6" stroke="#a37a00" stroke-width="1.5"/>
+<text x="1766.5" y="97" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">HC4_F</text>
 <polyline points="1380,120 1380,213.0" fill="none" stroke="#111" stroke-width="2"/>
 <polyline points="1380,257.0 1380,350" fill="none" stroke="#111" stroke-width="2"/>
 <rect x="1372" y="213.0" width="16" height="44" fill="#fff" stroke="#111" stroke-width="2"/>
@@ -181,7 +183,7 @@
 <polyline points="1644,172.5 1676,172.5" fill="none" stroke="#111" stroke-width="3"/>
 <polyline points="1644,182.5 1676,182.5" fill="none" stroke="#111" stroke-width="3"/>
 <text x="1682" y="175.5" font-size="14" text-anchor="start" fill="#111"></text>
-<text x="1612" y="150" font-size="13" text-anchor="start" fill="#111">C3</text>
+<text x="1612" y="150" font-size="13" text-anchor="start" fill="#111">C28</text>
 <text x="1612" y="214" font-size="13" text-anchor="start" fill="#111">100 nF</text>
 <circle cx="1380" cy="120" r="5" fill="#111"/>
 <circle cx="1590" cy="120" r="5" fill="#111"/>
@@ -288,7 +290,7 @@
 <text x="1408" y="995" font-size="14" text-anchor="start" fill="#111">RXD</text>
 <text x="1408" y="1035" font-size="14" text-anchor="start" fill="#111">TXD</text>
 <text x="1470" y="996" font-size="15" text-anchor="start" fill="#111" font-weight="bold">U10 USB-serial, 3.3 V</text>
-<text x="1470" y="1020" font-size="14" text-anchor="start" fill="#111">to an HC4 USB port; GND joined</text>
+<text x="1470" y="1020" font-size="14" text-anchor="start" fill="#111">J5, to an HC4 USB port; GND joined</text>
 <text x="1470" y="1040" font-size="13" text-anchor="start" fill="#111">powered by the NAS</text>
 <text x="1052" y="1095" font-size="14" text-anchor="end" fill="#111">GPIO17 TX2</text>
 <polyline points="1060,1090 1100,1090" fill="none" stroke="#111" stroke-width="2"/>
@@ -306,6 +308,6 @@
 <text x="1408" y="1095" font-size="14" text-anchor="start" fill="#111">RXD</text>
 <text x="1408" y="1135" font-size="14" text-anchor="start" fill="#111">TXD</text>
 <text x="1470" y="1096" font-size="15" text-anchor="start" fill="#111" font-weight="bold">U11 USB-serial, 3.3 V</text>
-<text x="1470" y="1120" font-size="14" text-anchor="start" fill="#111">to the HC2 USB port; GND joined</text>
+<text x="1470" y="1120" font-size="14" text-anchor="start" fill="#111">J6, to the HC2 USB port; GND joined</text>
 <text x="1470" y="1140" font-size="13" text-anchor="start" fill="#111">powered by the NAS</text>
 </svg>

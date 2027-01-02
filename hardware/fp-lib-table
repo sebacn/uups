@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "uups")(type "KiCad")(uri "${KIPRJMOD}/uups.pretty")(options "")(descr "uups modules and TPS55289")))

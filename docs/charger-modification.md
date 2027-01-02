@@ -66,13 +66,15 @@ Keep the current at or below the cell maker's recommended charging current.
 
 The VINSEN pin also works as an enable input. Above 1.5 V the charger runs, and below 1.3 V it goes into standby.
 
+These parts (Q4, R14, R15) are already on the board. Only a wire from the VINSEN pin to the board's `VINSEN` hole is needed.
+
 - Connect a small N-MOSFET, such as a 2N7002, from VINSEN (drain) to GND (source).
 - Drive the gate from GPIO10 through 1 kΩ, with 100 kΩ from gate to GND.
 - GPIO10 high turns the charger off.
 
 If the ESP32 fails, the charger stays on and still stops by itself when the pack is full.
 
-The chip also supports I2C, but with 5 V logic and the same `0x75` address as the IP2368. It is not used here.
+The chip also supports I2C, but with 5 V logic and the same `0x75` address as the converter. It is not used here.
 
 ## 4. Checks
 
